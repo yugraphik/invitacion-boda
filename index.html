@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- invitación privada: que no aparezca en buscadores -->
+<meta name="robots" content="noindex, nofollow">
+<title>Invitación de boda Luz y Diego</title>
+<meta name="description" content="Sábado 10 de abril de 2027. Toca el sello para abrir la invitación y confirmar tu asistencia.">
+<!-- vista previa al compartir (WhatsApp, Telegram, redes): la imagen necesita URL absoluta -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://luzydiego.eu/">
+<meta property="og:title" content="¡Nos casamos! Luz &amp; Diego · 10.04.2027">
+<meta property="og:description" content="Toca el sello para abrir la invitación y confirmar tu asistencia.">
+<meta property="og:image" content="https://luzydiego.eu/img/compartir.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lacre granate y flores azules con los nombres Luz y Diego y la fecha 10·04·2027">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/luxurious-script.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/eb-garamond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/sobre-exterior.webp" as="image">
+<link rel="stylesheet" href="css/styles.css">
+<script src="js/main.js" defer></script>
+</head>
+<body class="closed">
+
+<!-- =================== SOBRE =================== -->
+<div class="scene" id="scene">
+  <div class="envelope" id="envelope">
+    <div class="e-back"></div>
+
+    <div class="e-card" aria-hidden="true">
+      <img class="card-seal" src="img/lacre.webp" width="420" height="420" alt="">
+      <span class="names">Luz &amp; Diego</span>
+      <span class="when">10 · 04 · 2027</span>
+      <div class="tex" style="opacity:.2"></div>
+    </div>
+
+    <div class="e-pocket">
+      
+      </div>
+
+    <div class="e-flap">
+      <div class="face out">
+        <div class="shape">
+          <div class="flap-text">
+            <span class="s">¡Nos casamos!</span>
+            <span class="c">Luz &amp; Diego</span>
+            <span class="d">10.04.2027</span>
+          </div>
+        </div>
+        <div class="shade"></div>
+      </div>
+      <div class="face in"><div class="shape"></div><div class="lin"></div><div class="shade"></div></div>
+    </div>
+
+    <button class="seal" id="seal" type="button" aria-label="Abrir la invitación">
+      <span class="ring"></span>
+      <img src="img/lacre.webp" width="420" height="420" alt="">
+    </button>
+  </div>
+  <p class="to" id="to-env" hidden><span>Para</span><b></b></p>
+  <p class="hint">Toca el sello para abrir</p>
+</div>
+
+<!-- =================== INVITACIÓN =================== -->
+<main class="invite" id="invitacion">
+
+  <section class="hero">
+    <i class="fl fl-cluster bloom l" aria-hidden="true"></i>
+    <i class="fl fl-cluster bloom r" aria-hidden="true"></i>
+    <img class="wax-top rise" style="--d:0" src="img/lacre-portada.webp" width="420" height="420" alt="Lacre granate con el monograma D y L">
+    <p class="to rise" id="to-hero" style="--d:.5" hidden><span>Para</span><b></b></p>
+    <p class="caps first rise" style="--d:1">Junto a sus familias</p>
+    <h1 class="script names rise" style="--d:2"><span class="n1">Luz</span><span class="amp">&amp;</span><span class="n2">Diego</span></h1>
+    <p class="caps rise" style="--d:3">Os invitan a celebrar su boda</p>
+    <div class="date rise" style="--d:4">
+      <span class="side">Sábado</span>
+      <span class="mid"><b>10</b><small>2027</small></span>
+      <span class="side">Abril</span>
+    </div>
+  </section>
+
+  <section class="band">
+    <i class="fl fl-cluster bloom br" aria-hidden="true"></i>
+    <span class="sep" aria-hidden="true"><i></i><svg viewBox="0 0 24 24"><path d="M12 20.5 C5.5 16 2.8 12.6 2.8 9 A4.6 4.6 0 0 1 12 7.2 A4.6 4.6 0 0 1 21.2 9 C21.2 12.6 18.5 16 12 20.5 Z"/></svg><i></i></span>
+    <p class="quote">Hay días que se esperan toda una vida. El nuestro llega en abril, y queremos vivirlo contigo.</p>
+    <p class="caps" style="margin-bottom:4px">Faltan</p>
+    <div class="count">
+      <div><strong id="cd-d">0</strong><span>días</span></div><em>:</em>
+      <div><strong id="cd-h">00</strong><span>horas</span></div><em>:</em>
+      <div><strong id="cd-m">00</strong><span>min</span></div><em>:</em>
+      <div><strong id="cd-s">00</strong><span>seg</span></div>
+    </div>
+  </section>
+
+  <section class="story">
+    <img class="pedida2 rise" loading="lazy" src="img/pedida.webp" width="900" height="1124" alt="Ilustración a línea de la pedida de mano en el Teide, rodeada de flores">
+    <p class="soft story-cap">A los pies del Teide, donde empezó todo.</p>
+  </section>
+
+  <section class="sky">
+    <p class="caps">Dos días para celebrar</p>
+    <h2 class="script">El programa</h2>
+    <ol class="timeline">
+      <li>
+        <div class="day"><b>09</b><small>Viernes<br>abril</small><svg class="ic ic-day" viewBox="0 0 120 92" aria-hidden="true"><g transform="translate(44 34) rotate(14)">
+<path class="b" d="M-22 0 C-21 11 -11 17 0 17 C11 17 21 11 22 0 Z"/><ellipse rx="22" ry="4"/>
+<path class="h" d="M-20 4 C-10 7 10 7 20 4 M-15 8 C-13 12 -10 14 -6 15 M-9 9 C-8 12 -6 15 -3 16 M9 10 C11 12 12 13 15 12 M13 8 C15 10 17 9 18 7"/>
+<path d="M-1.3 17 C-1 30 -1 40 -2.5 52 M1.3 17 C1 30 1 40 2.5 52"/><ellipse class="b" cy="53" rx="12" ry="3"/>
+<circle class="h" cx="-5" cy="9" r=".9"/><circle class="h" cx="3" cy="11" r=".7"/><circle class="h" cx="7" cy="8" r=".8"/></g><g transform="translate(76 34) rotate(-14)">
+<path class="b" d="M-22 0 C-21 11 -11 17 0 17 C11 17 21 11 22 0 Z"/><ellipse rx="22" ry="4"/>
+<path class="h" d="M-20 4 C-10 7 10 7 20 4 M-15 8 C-13 12 -10 14 -6 15 M-9 9 C-8 12 -6 15 -3 16 M9 10 C11 12 12 13 15 12 M13 8 C15 10 17 9 18 7"/>
+<path d="M-1.3 17 C-1 30 -1 40 -2.5 52 M1.3 17 C1 30 1 40 2.5 52"/><ellipse class="b" cy="53" rx="12" ry="3"/>
+<circle class="h" cx="-5" cy="9" r=".9"/><circle class="h" cx="3" cy="11" r=".7"/><circle class="h" cx="7" cy="8" r=".8"/></g><path d="M60 7 V1 M53 9 l-4 -4 M67 9 l4 -4" class="h"/></svg></div>
+        <div class="info">
+          <h3 class="script">Preboda</h3>
+          <p class="place">Iberostar Heritage Grand Mencey</p>
+          <a class="map" href="https://www.google.com/maps/search/?api=1&query=Iberostar%20Heritage%20Grand%20Mencey" target="_blank" rel="noopener">Ver en el mapa</a>
+        </div>
+      </li>
+      <li class="main">
+        <div class="day"><b>10</b><small>Sábado<br>abril</small><svg class="ic ic-day" viewBox="0 0 120 108" aria-hidden="true">
+<path class="b" d="M14 50 C13 64 12 80 10 96 Q20 101 30 97 Q40 102 50 98 Q60 103 70 98 Q80 102 90 97 Q100 101 110 96 C108 80 107 64 106 50 Z"/>
+<path class="h" d="M22 56 C20 70 20 84 20 99 M30 58 C29 72 29 84 30 97 M50 59 C50 74 49 86 50 98 M70 59 C70 74 71 86 70 98 M90 58 C91 72 91 84 90 97 M100 56 C102 70 102 84 101 99 M96 60 C97 74 97 86 96 98 M104 58 C105 72 105 84 105 97"/>
+<ellipse class="b" cx="60" cy="50" rx="46" ry="9"/>
+<ellipse cx="40" cy="52" rx="9" ry="2.4"/><ellipse cx="80" cy="52" rx="9" ry="2.4"/>
+<path d="M28.5 48 V20 M31.5 48 V20 M28.5 20 H31.5 M24 49 C26 45 34 45 36 49 M88.5 48 V20 M91.5 48 V20 M88.5 20 H91.5 M84 49 C86 45 94 45 96 49"/>
+<path d="M30 18 C27 14 30 10 30 7 C31 11 33 14 30 18Z M90 18 C87 14 90 10 90 7 C91 11 93 14 90 18Z"/>
+<path class="b" d="M54 49 C52 43 56 39 60 39 C64 39 68 43 66 49 Z"/><path d="M60 39 V33"/>
+<path class="h" d="M44 31 q-7 -3 -9 2 q5 2 9 -2 M76 31 q7 -3 9 2 q-5 2 -9 -2 M56 42 V47 M60 41 V48 M64 42 V47"/>
+<g transform="translate(52 28)"><circle class="b" r="5.5"/><path class="h" d="M-1.9 0 a1.9 1.9 0 1 1 1.9 1.9 a3.6 3.6 0 1 0 -3.6 -3.6"/></g><g transform="translate(68 28)"><circle class="b" r="5.5"/><path class="h" d="M-1.9 0 a1.9 1.9 0 1 1 1.9 1.9 a3.6 3.6 0 1 0 -3.6 -3.6"/></g><g transform="translate(60 23)"><circle class="b" r="6"/><path class="h" d="M-2.1 0 a2.1 2.1 0 1 1 2.1 2.1 a3.9 3.9 0 1 0 -3.9 -3.9"/></g></svg></div>
+        <div class="info">
+          <h3 class="script">La boda</h3>
+          <p class="place">Banquete en la Finca La Gañanía</p>
+          <a class="map" href="https://www.google.com/maps/search/?api=1&query=Finca%20La%20Ga%C3%B1an%C3%ADa%20Puerto%20de%20la%20Cruz" target="_blank" rel="noopener">Ver en el mapa</a>
+          <p class="bus"><svg class="ic ic-bus" viewBox="0 0 120 68" aria-hidden="true">
+<path class="b" d="M8 50 V26 C8 16 16 12 26 12 H96 C106 12 112 20 112 30 V50 Z"/>
+<path d="M14 16 H104 M8 38 H112"/>
+<rect x="16" y="20" width="10" height="13" rx="2"/><rect x="30" y="20" width="10" height="13" rx="2"/><rect x="44" y="20" width="10" height="13" rx="2"/><rect x="58" y="20" width="10" height="13" rx="2"/><rect x="72" y="20" width="10" height="13" rx="2"/>
+<path d="M88 20 V50 M96 20 V50 M100 20 C106 21 109 26 109 33 H100 Z"/><circle cx="109" cy="44" r="2"/>
+<path class="h" d="M12 42 H84 M12 46 H84 M5 50 H115"/>
+<circle class="b" cx="30" cy="52" r="8"/><circle cx="30" cy="52" r="3"/><circle class="b" cx="90" cy="52" r="8"/><circle cx="90" cy="52" r="3"/>
+<path class="h" d="M0 62 H120"/></svg><span>Habrá autobús hasta la finca: dinos en la confirmación si lo necesitas.</span></p>
+        </div>
+      </li>
+    </ol>
+    <img class="salon" loading="lazy" src="img/salon.webp" width="1000" height="666" alt="Ilustración a línea del salón del banquete con mesas redondas, sillas y centros de flores">
+  </section>
+
+  <section class="stay">
+    <p class="caps">Si vienes de fuera</p>
+    <h2 class="script">Alojamiento</h2>
+    <p>Hemos conseguido un descuento para nuestros invitados en el Iberostar Heritage Grand Mencey.</p>
+    <div class="voucher">
+      <div class="v-top"><span class="pct">10%</span><span class="caps">de descuento</span></div>
+      <div class="v-cut" aria-hidden="true"></div>
+      <div class="v-body">
+        <p class="caps v-label">Código promocional</p>
+        <div class="promo"><span id="promo">LUZYDIEGO</span><button type="button" id="copy-promo">Copiar</button></div>
+        <dl class="terms">
+          <dt>Estancias</dt><dd>Del 5 al 12 de abril de 2027, ambos incluidos</dd>
+          <dt>Reservas</dt><dd>Hasta el 12 de abril de 2027</dd>
+          <dt>Habitación</dt><dd>Todas las categorías, tarifa online y no reembolsable</dd>
+          <dt>Régimen</dt><dd>Alojamiento y desayuno</dd>
+          <dt>Mínimo</dt><dd>Sin estancia mínima</dd>
+        </dl>
+      </div>
+    </div>
+    <p class="soft" style="margin-bottom:0">Siempre sujeto a disponibilidad: mejor reservar pronto.</p>
+  </section>
+
+  <section class="gift">
+    <div class="arch">
+      <i class="fl fl-lilydiv lilydiv" aria-hidden="true" ></i>
+      <p class="caps">Un detalle</p>
+      <h2 class="script">Regalo</h2>
+      <p>No tenemos lista de bodas. Vuestra compañía es nuestro mejor regalo, pero si queréis tener un detalle con nosotros, podéis hacerlo aquí:</p>
+      <div class="iban"><span id="iban">ES18 0186 5001 6705 2763 1918</span><button type="button" id="copy">Copiar</button></div>
+      <p class="soft" style="margin-top:12px">Titulares: Luz y Diego</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <i class="fl fl-cluster bloom tl" aria-hidden="true"></i>
+    <i class="fl fl-lilydiv lilydiv" aria-hidden="true" style="color:var(--sky);opacity:.75"></i>
+    <p class="caps">Antes del gran día</p>
+    <h2 class="script">Confirmación</h2>
+    <p>Nos ayudará mucho que nos confirmes si vienes.</p>
+    <form id="rsvp" novalidate>
+      <div>
+        <label for="f-name">Nombre y apellidos</label>
+        <input type="text" id="f-name" autocomplete="name">
+      </div>
+      <fieldset>
+        <legend>Asistencia</legend>
+        <div class="radios">
+          <label for="f-yes"><input type="radio" name="att" id="f-yes" value="Sí, allí estaré" checked> Sí, allí estaré</label>
+          <label for="f-no"><input type="radio" name="att" id="f-no" value="No podré ir"> No podré ir</label>
+        </div>
+      </fieldset>
+      <fieldset id="bus-q">
+        <legend>¿Necesitáis autobús a la Finca Gañanía?</legend>
+        <div class="radios">
+          <label for="f-bus-yes"><input type="radio" name="bus" id="f-bus-yes" value="Sí"> Sí, por favor</label>
+          <label for="f-bus-no"><input type="radio" name="bus" id="f-bus-no" value="No"> No, iré por mi cuenta</label>
+        </div>
+      </fieldset>
+      <div>
+        <label for="f-guests">Número de personas</label>
+        <select id="f-guests"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+      </div>
+      <div>
+        <label for="f-notes">Alergias o lo que quieras contarnos</label>
+        <textarea id="f-notes"></textarea>
+      </div>
+      <a class="btn" id="send" href="#" target="_blank" rel="noopener">Confirmar asistencia</a>
+      <p class="small">Se abrirá WhatsApp con el mensaje ya escrito.</p>
+    </form>
+  </section>
+
+  <section class="closing">
+    <i class="fl fl-garland garland" aria-hidden="true"></i>
+    <p class="caps" style="margin-top:24px">Esperamos contar con tu presencia</p>
+    <p class="script thanks">¡Muchas gracias!</p>
+    <img class="wax-end" loading="lazy" src="img/lacre.webp" width="420" height="420" alt="Lacre azul con el monograma D y L">
+    <button class="replay" type="button" id="replay">Volver a cerrar el sobre</button>
+  </section>
+</main>
+
+</body>
+</html>

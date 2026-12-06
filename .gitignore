@@ -1,0 +1,6 @@
+.DS_Store
+# configuración del antiguo despliegue en Cloudflare (ya no se usa)
+.wrangler/
+wrangler.jsonc
+_headers
+.assetsignore
