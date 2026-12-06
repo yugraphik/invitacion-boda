@@ -104,7 +104,7 @@ function buildLink(){
   if ($('f-yes').checked){
     lines.push('Personas: ' + $('f-guests').value);
     const bus = form.querySelector('input[name=bus]:checked');
-    lines.push('Autobús a la finca: ' + (bus ? bus.value : 'sin indicar'));
+    lines.push('Guagua a la finca: ' + (bus ? bus.value : 'sin indicar'));
   }
   $('bus-q').hidden = !$('f-yes').checked;
   const notes = $('f-notes').value.trim();
