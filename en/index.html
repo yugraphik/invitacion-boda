@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- invitación privada: que no aparezca en buscadores -->
+<meta name="robots" content="noindex, nofollow">
+<title>Wedding invitation · Luz &amp; Diego</title>
+<meta name="description" content="Saturday 10 April 2027. Tap the seal to open the invitation and RSVP.">
+<!-- vista previa al compartir (WhatsApp, Telegram, redes): la imagen necesita URL absoluta -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://luzydiego.eu/en/">
+<meta property="og:title" content="We’re getting married! Luz &amp; Diego · 10 April 2027">
+<meta property="og:description" content="Tap the seal to open the invitation and RSVP.">
+<meta property="og:image" content="https://luzydiego.eu/img/compartir-en.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Burgundy wax seal and blue flowers with the names Luz and Diego and the date 10·04·2027">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../fonts/luxurious-script.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/eb-garamond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../img/sobre-exterior.webp" as="image">
+<link rel="stylesheet" href="../css/styles.css">
+<script src="../js/main.js" defer></script>
+</head>
+<body class="closed">
+
+<!-- =================== SOBRE =================== -->
+<div class="scene" id="scene">
+  <div class="envelope" id="envelope">
+    <div class="e-back"></div>
+
+    <div class="e-card" aria-hidden="true">
+      <img class="card-seal" src="../img/lacre.webp" width="420" height="420" alt="">
+      <span class="names">Luz &amp; Diego</span>
+      <span class="when">10 · 04 · 2027</span>
+      <div class="tex" style="opacity:.2"></div>
+    </div>
+
+    <div class="e-pocket">
+      
+      </div>
+
+    <div class="e-flap">
+      <div class="face out">
+        <div class="shape">
+          <div class="flap-text">
+            <span class="s">We’re getting married!</span>
+            <span class="c">Luz &amp; Diego</span>
+            <span class="d">10.04.2027</span>
+          </div>
+        </div>
+        <div class="shade"></div>
+      </div>
+      <div class="face in"><div class="shape"></div><div class="lin"></div><div class="shade"></div></div>
+    </div>
+
+    <button class="seal" id="seal" type="button" aria-label="Open the invitation">
+      <span class="ring"></span>
+      <img src="../img/lacre.webp" width="420" height="420" alt="">
+    </button>
+  </div>
+  <p class="to" id="to-env" hidden><span>To</span><b></b></p>
+  <p class="hint">Tap the seal to open</p>
+</div>
+
+<!-- =================== INVITACIÓN =================== -->
+<main class="invite" id="invitacion">
+
+  <section class="hero">
+    <i class="fl fl-cluster bloom l" aria-hidden="true"></i>
+    <i class="fl fl-cluster bloom r" aria-hidden="true"></i>
+    <img class="wax-top rise" style="--d:0" src="../img/lacre-portada.webp" width="420" height="420" alt="Burgundy wax seal with the monogram D and L">
+    <p class="to rise" id="to-hero" style="--d:.5" hidden><span>To</span><b></b></p>
+    <p class="caps first rise" style="--d:1;text-wrap:balance">Together with their families</p>
+    <h1 class="script names rise" style="--d:2"><span class="n1">Luz</span><span class="amp">&amp;</span><span class="n2">Diego</span></h1>
+    <p class="caps rise" style="--d:3;text-wrap:balance">Invite you to celebrate their wedding</p>
+    <div class="date rise" style="--d:4">
+      <span class="side">Saturday</span>
+      <span class="mid"><b>10</b><small>2027</small></span>
+      <span class="side">April</span>
+    </div>
+  </section>
+
+  <section class="band">
+    <i class="fl fl-cluster bloom br" aria-hidden="true"></i>
+    <span class="sep" aria-hidden="true"><i></i><svg viewBox="0 0 24 24"><path d="M12 20.5 C5.5 16 2.8 12.6 2.8 9 A4.6 4.6 0 0 1 12 7.2 A4.6 4.6 0 0 1 21.2 9 C21.2 12.6 18.5 16 12 20.5 Z"/></svg><i></i></span>
+    <p class="quote">Some days are worth waiting a lifetime for. Ours arrives in April, and we want to share it with you.</p>
+    <p class="caps" style="margin-bottom:4px">Counting down</p>
+    <div class="count">
+      <div><strong id="cd-d">0</strong><span>days</span></div><em>:</em>
+      <div><strong id="cd-h">00</strong><span>hours</span></div><em>:</em>
+      <div><strong id="cd-m">00</strong><span>min</span></div><em>:</em>
+      <div><strong id="cd-s">00</strong><span>sec</span></div>
+    </div>
+  </section>
+
+  <section class="story">
+    <img class="pedida2 rise" loading="lazy" src="../img/pedida.webp" width="900" height="1124" alt="Line drawing of the proposal on Mount Teide, surrounded by flowers">
+    <p class="soft story-cap">At the foot of Mount Teide, where it all began.</p>
+  </section>
+
+  <section class="sky">
+    <p class="caps">Two days of celebration</p>
+    <h2 class="script">The weekend</h2>
+    <ol class="timeline">
+      <li>
+        <div class="day"><b>09</b><small>Friday<br>April</small><svg class="ic ic-day" viewBox="0 0 120 92" aria-hidden="true"><g transform="translate(44 34) rotate(14)">
+<path class="b" d="M-22 0 C-21 11 -11 17 0 17 C11 17 21 11 22 0 Z"/><ellipse rx="22" ry="4"/>
+<path class="h" d="M-20 4 C-10 7 10 7 20 4 M-15 8 C-13 12 -10 14 -6 15 M-9 9 C-8 12 -6 15 -3 16 M9 10 C11 12 12 13 15 12 M13 8 C15 10 17 9 18 7"/>
+<path d="M-1.3 17 C-1 30 -1 40 -2.5 52 M1.3 17 C1 30 1 40 2.5 52"/><ellipse class="b" cy="53" rx="12" ry="3"/>
+<circle class="h" cx="-5" cy="9" r=".9"/><circle class="h" cx="3" cy="11" r=".7"/><circle class="h" cx="7" cy="8" r=".8"/></g><g transform="translate(76 34) rotate(-14)">
+<path class="b" d="M-22 0 C-21 11 -11 17 0 17 C11 17 21 11 22 0 Z"/><ellipse rx="22" ry="4"/>
+<path class="h" d="M-20 4 C-10 7 10 7 20 4 M-15 8 C-13 12 -10 14 -6 15 M-9 9 C-8 12 -6 15 -3 16 M9 10 C11 12 12 13 15 12 M13 8 C15 10 17 9 18 7"/>
+<path d="M-1.3 17 C-1 30 -1 40 -2.5 52 M1.3 17 C1 30 1 40 2.5 52"/><ellipse class="b" cy="53" rx="12" ry="3"/>
+<circle class="h" cx="-5" cy="9" r=".9"/><circle class="h" cx="3" cy="11" r=".7"/><circle class="h" cx="7" cy="8" r=".8"/></g><path d="M60 7 V1 M53 9 l-4 -4 M67 9 l4 -4" class="h"/></svg></div>
+        <div class="info">
+          <h3 class="script">Welcome party</h3>
+          <p class="place">Iberostar Heritage Grand Mencey</p>
+          <a class="map" href="https://www.google.com/maps/search/?api=1&query=Iberostar%20Heritage%20Grand%20Mencey" target="_blank" rel="noopener">View on map</a>
+        </div>
+      </li>
+      <li class="main">
+        <div class="day"><b>10</b><small>Saturday<br>April</small><svg class="ic ic-day" viewBox="0 0 120 108" aria-hidden="true">
+<path class="b" d="M14 50 C13 64 12 80 10 96 Q20 101 30 97 Q40 102 50 98 Q60 103 70 98 Q80 102 90 97 Q100 101 110 96 C108 80 107 64 106 50 Z"/>
+<path class="h" d="M22 56 C20 70 20 84 20 99 M30 58 C29 72 29 84 30 97 M50 59 C50 74 49 86 50 98 M70 59 C70 74 71 86 70 98 M90 58 C91 72 91 84 90 97 M100 56 C102 70 102 84 101 99 M96 60 C97 74 97 86 96 98 M104 58 C105 72 105 84 105 97"/>
+<ellipse class="b" cx="60" cy="50" rx="46" ry="9"/>
+<ellipse cx="40" cy="52" rx="9" ry="2.4"/><ellipse cx="80" cy="52" rx="9" ry="2.4"/>
+<path d="M28.5 48 V20 M31.5 48 V20 M28.5 20 H31.5 M24 49 C26 45 34 45 36 49 M88.5 48 V20 M91.5 48 V20 M88.5 20 H91.5 M84 49 C86 45 94 45 96 49"/>
+<path d="M30 18 C27 14 30 10 30 7 C31 11 33 14 30 18Z M90 18 C87 14 90 10 90 7 C91 11 93 14 90 18Z"/>
+<path class="b" d="M54 49 C52 43 56 39 60 39 C64 39 68 43 66 49 Z"/><path d="M60 39 V33"/>
+<path class="h" d="M44 31 q-7 -3 -9 2 q5 2 9 -2 M76 31 q7 -3 9 2 q-5 2 -9 -2 M56 42 V47 M60 41 V48 M64 42 V47"/>
+<g transform="translate(52 28)"><circle class="b" r="5.5"/><path class="h" d="M-1.9 0 a1.9 1.9 0 1 1 1.9 1.9 a3.6 3.6 0 1 0 -3.6 -3.6"/></g><g transform="translate(68 28)"><circle class="b" r="5.5"/><path class="h" d="M-1.9 0 a1.9 1.9 0 1 1 1.9 1.9 a3.6 3.6 0 1 0 -3.6 -3.6"/></g><g transform="translate(60 23)"><circle class="b" r="6"/><path class="h" d="M-2.1 0 a2.1 2.1 0 1 1 2.1 2.1 a3.9 3.9 0 1 0 -3.9 -3.9"/></g></svg></div>
+        <div class="info">
+          <h3 class="script">The wedding</h3>
+          <p class="place">Reception at Finca La Gañanía</p>
+          <a class="map" href="https://www.google.com/maps/search/?api=1&query=Finca%20La%20Ga%C3%B1an%C3%ADa%20Puerto%20de%20la%20Cruz" target="_blank" rel="noopener">View on map</a>
+          <p class="bus"><svg class="ic ic-bus" viewBox="0 0 120 68" aria-hidden="true">
+<path class="b" d="M8 50 V26 C8 16 16 12 26 12 H96 C106 12 112 20 112 30 V50 Z"/>
+<path d="M14 16 H104 M8 38 H112"/>
+<rect x="16" y="20" width="10" height="13" rx="2"/><rect x="30" y="20" width="10" height="13" rx="2"/><rect x="44" y="20" width="10" height="13" rx="2"/><rect x="58" y="20" width="10" height="13" rx="2"/><rect x="72" y="20" width="10" height="13" rx="2"/>
+<path d="M88 20 V50 M96 20 V50 M100 20 C106 21 109 26 109 33 H100 Z"/><circle cx="109" cy="44" r="2"/>
+<path class="h" d="M12 42 H84 M12 46 H84 M5 50 H115"/>
+<circle class="b" cx="30" cy="52" r="8"/><circle cx="30" cy="52" r="3"/><circle class="b" cx="90" cy="52" r="8"/><circle cx="90" cy="52" r="3"/>
+<path class="h" d="M0 62 H120"/></svg><span>A shuttle bus will run to the venue: tell us in your RSVP if you need it.</span></p>
+        </div>
+      </li>
+    </ol>
+    <img class="salon" loading="lazy" src="../img/salon.webp" width="1000" height="666" alt="Line drawing of the reception hall with round tables, chairs and flower centrepieces">
+  </section>
+
+  <section class="stay">
+    <p class="caps">Coming from afar?</p>
+    <h2 class="script">Where to stay</h2>
+    <p>We’ve arranged a discount for our guests at the Iberostar Heritage Grand Mencey.</p>
+    <div class="voucher">
+      <div class="v-top"><span class="pct">10%</span><span class="caps">discount</span></div>
+      <div class="v-cut" aria-hidden="true"></div>
+      <div class="v-body">
+        <p class="caps v-label">Promo code</p>
+        <div class="promo"><span id="promo">LUZYDIEGO</span><button type="button" id="copy-promo">Copy</button></div>
+        <dl class="terms">
+          <dt>Stays</dt><dd>5 to 12 April 2027, both included</dd>
+          <dt>Book by</dt><dd>12 April 2027</dd>
+          <dt>Rooms</dt><dd>All room types, online non-refundable rate</dd>
+          <dt>Board</dt><dd>Bed and breakfast</dd>
+          <dt>Minimum</dt><dd>No minimum stay</dd>
+        </dl>
+      </div>
+    </div>
+    <p class="soft" style="margin-bottom:0">Subject to availability, so we recommend booking early.</p>
+  </section>
+
+  <section class="gift">
+    <div class="arch">
+      <i class="fl fl-lilydiv lilydiv" aria-hidden="true" ></i>
+      <p class="caps">If you wish</p>
+      <h2 class="script">Gifts</h2>
+      <p>We don’t have a gift list. Having you with us is the best gift we could ask for, but if you’d like to give us something, you can do so here:</p>
+      <div class="iban"><span id="iban">ES18 0186 5001 6705 2763 1918</span><button type="button" id="copy">Copy</button></div>
+      <p class="soft" style="margin-top:12px;text-wrap:balance">Account holders: Luz and Diego</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <i class="fl fl-cluster bloom tl" aria-hidden="true"></i>
+    <i class="fl fl-lilydiv lilydiv" aria-hidden="true" style="color:var(--sky);opacity:.75"></i>
+    <p class="caps">Before the big day</p>
+    <h2 class="script">Kindly reply</h2>
+    <p>Please let us know whether you can make it.</p>
+    <form id="rsvp" novalidate>
+      <div>
+        <label for="f-name">Full name</label>
+        <input type="text" id="f-name" autocomplete="name">
+      </div>
+      <fieldset>
+        <legend>Will you attend?</legend>
+        <div class="radios">
+          <label for="f-yes"><input type="radio" name="att" id="f-yes" value="Yes, I’ll be there" checked> Yes, I’ll be there</label>
+          <label for="f-no"><input type="radio" name="att" id="f-no" value="Sorry, I can’t make it"> Sorry, I can’t make it</label>
+        </div>
+      </fieldset>
+      <fieldset id="bus-q">
+        <legend>Will you need the shuttle bus to Finca La Gañanía?</legend>
+        <div class="radios">
+          <label for="f-bus-yes"><input type="radio" name="bus" id="f-bus-yes" value="Yes"> Yes, please</label>
+          <label for="f-bus-no"><input type="radio" name="bus" id="f-bus-no" value="No"> No, I’ll make my own way</label>
+        </div>
+      </fieldset>
+      <div>
+        <label for="f-guests">Number of guests</label>
+        <select id="f-guests"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+      </div>
+      <div>
+        <label for="f-notes">Allergies or anything else you’d like to tell us</label>
+        <textarea id="f-notes"></textarea>
+      </div>
+      <a class="btn" id="send" href="#" target="_blank" rel="noopener">Send RSVP</a>
+      <p class="small">WhatsApp will open with your message ready to send.</p>
+    </form>
+  </section>
+
+  <section class="closing">
+    <i class="fl fl-garland garland" aria-hidden="true"></i>
+    <p class="caps" style="margin-top:24px">We hope to see you there</p>
+    <p class="script thanks">Thank you!</p>
+    <img class="wax-end" loading="lazy" src="../img/lacre.webp" width="420" height="420" alt="Blue wax seal with the monogram D and L">
+    <button class="replay" type="button" id="replay">Close the envelope again</button>
+  </section>
+</main>
+
+</body>
+</html>

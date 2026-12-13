@@ -5,8 +5,24 @@ const CONFIG = {
   novios: 'Luz y Diego'
 };
 
-/* ====== Destinatario: luzydiego.eu/?para=Ana%20y%20Pedro ====== */
-const guest = (new URLSearchParams(location.search).get('para') || '').replace(/\s+/g, ' ').trim().slice(0, 60);
+/* ====== Textos del script en cada idioma (el de la página lo marca <html lang>) ====== */
+const TEXTOS = {
+  es: {
+    invitacionPara: 'Invitación para ', copiar: 'Copiar', copiado: 'Copiado', aMano: 'Cópialo a mano',
+    sinNombre: '(sin nombre)', titulo: 'Confirmación boda ', nombre: 'Nombre: ', asistencia: 'Asistencia: ',
+    personas: 'Personas: ', guagua: 'Guagua a la finca: ', sinIndicar: 'sin indicar', notas: 'Notas: '
+  },
+  en: {
+    invitacionPara: 'Invitation for ', copiar: 'Copy', copiado: 'Copied', aMano: 'Please copy it manually',
+    sinNombre: '(no name)', titulo: 'Wedding RSVP ', novios: 'Luz & Diego', nombre: 'Name: ', asistencia: 'Attending: ',
+    personas: 'Guests: ', guagua: 'Shuttle bus to the venue: ', sinIndicar: 'not specified', notas: 'Notes: '
+  }
+};
+const T = TEXTOS[document.documentElement.lang] || TEXTOS.es;
+
+/* ====== Destinatario: luzydiego.eu/?para=Ana%20y%20Pedro (en inglés también vale /en/?to=Anna%20and%20Peter) ====== */
+const query = new URLSearchParams(location.search);
+const guest = (query.get('para') || query.get('to') || '').replace(/\s+/g, ' ').trim().slice(0, 60);
 if (guest) {
   for (const id of ['to-env', 'to-hero']) {
     const el = document.getElementById(id);
@@ -15,7 +31,7 @@ if (guest) {
   }
   document.body.classList.add('has-guest');
   document.getElementById('f-name').value = guest;   // se puede cambiar antes de confirmar
-  document.title = 'Invitación para ' + guest + ' · Luz y Diego';
+  document.title = T.invitacionPara + guest + ' · Luz & Diego';
 }
 
 /* ====== Sobre ====== */
@@ -87,9 +103,9 @@ document.addEventListener('visibilitychange', () => {
 function copyButton(btnId, textId, clean){
   $(btnId).addEventListener('click', async e => {
     const b = e.currentTarget;
-    try { await navigator.clipboard.writeText(clean($(textId).textContent)); b.textContent = 'Copiado'; }
-    catch (_) { b.textContent = 'Cópialo a mano'; }
-    setTimeout(() => b.textContent = 'Copiar', 2200);
+    try { await navigator.clipboard.writeText(clean($(textId).textContent)); b.textContent = T.copiado; }
+    catch (_) { b.textContent = T.aMano; }
+    setTimeout(() => b.textContent = T.copiar, 2200);
   });
 }
 copyButton('copy', 'iban', s => s.replace(/\s/g,''));
@@ -98,17 +114,17 @@ copyButton('copy-promo', 'promo', s => s.trim());
 /* ====== Confirmación por WhatsApp ====== */
 const form = $('rsvp');
 function buildLink(){
-  const name = $('f-name').value.trim() || '(sin nombre)';
+  const name = $('f-name').value.trim() || T.sinNombre;
   const att = form.querySelector('input[name=att]:checked').value;
-  const lines = ['Confirmación boda ' + CONFIG.novios, 'Nombre: ' + name, 'Asistencia: ' + att];
+  const lines = [T.titulo + (T.novios || CONFIG.novios), T.nombre + name, T.asistencia + att];
   if ($('f-yes').checked){
-    lines.push('Personas: ' + $('f-guests').value);
+    lines.push(T.personas + $('f-guests').value);
     const bus = form.querySelector('input[name=bus]:checked');
-    lines.push('Guagua a la finca: ' + (bus ? bus.value : 'sin indicar'));
+    lines.push(T.guagua + (bus ? bus.value : T.sinIndicar));
   }
   $('bus-q').hidden = !$('f-yes').checked;
   const notes = $('f-notes').value.trim();
-  if (notes) lines.push('Notas: ' + notes);
+  if (notes) lines.push(T.notas + notes);
   $('send').href = 'https://wa.me/' + CONFIG.whatsapp + '?text=' + encodeURIComponent(lines.join('\n'));
 }
 form.addEventListener('input', buildLink);
