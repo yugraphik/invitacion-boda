@@ -288,6 +288,11 @@ p{margin:0 auto 12px;max-width:32ch}
   -webkit-mask:radial-gradient(ellipse 72% 72% at 50% 50%,#000 84%,transparent 100%);
           mask:radial-gradient(ellipse 72% 72% at 50% 50%,#000 84%,transparent 100%)}
 
+/* Ilustración de la finca (exterior), antes de la del salón */
+.finca{margin:6px 0 0}
+.finca .salon{margin-top:0}
+.finca figcaption{margin:-4px auto 0;font-size:18px}
+
 /* Ilustración de la pedida */
 .pedida2{display:block;width:100%;max-width:400px;height:auto;margin:4px auto 0;mix-blend-mode:multiply;-webkit-mask:radial-gradient(ellipse 75% 75% at 50% 50%,#000 86%,transparent 100%);mask:radial-gradient(ellipse 75% 75% at 50% 50%,#000 86%,transparent 100%)}
 .invite > section.story{padding:26px 0 46px;background:var(--paper)}
